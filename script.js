@@ -476,7 +476,7 @@ if (imageDialog && typeof imageDialog.showModal === 'function') {
       if (link.hash && routeFromHash(link.hash) === route) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
     });
-    document.title = titles[route] + ' | Güegüense Digital';
+    document.title = titles[route] + ' | Gueguense Digital';
     main.dataset.view = route;
     if (focus) {
       const heading = sections.find(section => !section.hidden)?.querySelector('h1, h2');
